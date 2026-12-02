@@ -39,13 +39,13 @@
       }
       body {
         margin: 0;
-        font-family: "Archivo", system-ui, -apple-system, "Segoe UI", sans-serif;
+        font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
         background: var(--bg);
         color: var(--ink);
         line-height: 1.6;
         -webkit-font-smoothing: antialiased;
       }
-      .mono { font-family: "IBM Plex Mono", ui-monospace, monospace; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
       a { color: var(--cyan-dark); }
       img { max-width: 100%; }
 
@@ -89,7 +89,7 @@
         display: grid; grid-template-columns: 1fr 300px; gap: 44px; align-items: center;
       }
       .hero-eyebrow {
-        font-family: "IBM Plex Mono", monospace; font-size: 0.78rem; letter-spacing: 0.14em;
+        font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.78rem; letter-spacing: 0.14em;
         text-transform: uppercase; color: var(--cyan); margin: 0 0 14px;
         display: flex; align-items: center; gap: 10px;
       }
@@ -127,7 +127,7 @@
         box-shadow: 0 18px 44px rgba(0,0,0,0.35);
       }
       .photo-frame img { width: 100%; height: 100%; object-fit: cover; object-position: center 18%; display: block; }
-      .photo-caption { margin-top: 14px; color: var(--hero-soft); font-size: 0.85rem; font-family: "IBM Plex Mono", monospace; letter-spacing: 0.06em; }
+      .photo-caption { margin-top: 14px; color: var(--hero-soft); font-size: 0.85rem; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; letter-spacing: 0.06em; }
 
       /* ---------- Focus strip ---------- */
       .focus-strip { background: var(--surface); border-bottom: 1px solid var(--line); }
@@ -135,7 +135,7 @@
         max-width: 1080px; margin: 0 auto; padding: 18px 20px;
         display: flex; flex-wrap: wrap; gap: 10px; align-items: center;
       }
-      .focus-label { font-family: "IBM Plex Mono", monospace; font-size: 0.76rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-faint); margin-right: 4px; }
+      .focus-label { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.76rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-faint); margin-right: 4px; }
       .focus-chip {
         background: var(--chip-bg); color: var(--ink); border: 1px solid var(--line);
         font-size: 0.88rem; font-weight: 600; padding: 8px 14px; border-radius: 999px;
@@ -172,7 +172,7 @@
       .spec h3 { margin: 0 0 6px; font-size: 1.08rem; letter-spacing: -0.01em; }
       .spec p { margin: 0; color: var(--ink-soft); font-size: 0.95rem; }
       .spec .tags { margin-top: 12px; display: flex; flex-wrap: wrap; gap: 6px; }
-      .tag { font-family: "IBM Plex Mono", monospace; font-size: 0.72rem; padding: 4px 9px; border-radius: 6px; background: var(--panel); color: var(--ink-soft); border: 1px solid var(--line); }
+      .tag { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.72rem; padding: 4px 9px; border-radius: 6px; background: var(--panel); color: var(--ink-soft); border: 1px solid var(--line); }
 
       /* Project */
       .project {
@@ -181,13 +181,13 @@
         box-shadow: var(--shadow);
       }
       .project h3 { margin: 0 0 8px; font-size: 1.3rem; letter-spacing: -0.01em; }
-      .project .kicker { font-family: "IBM Plex Mono", monospace; font-size: 0.74rem; letter-spacing: 0.13em; text-transform: uppercase; color: var(--cyan); margin: 0 0 10px; }
+      .project .kicker { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.74rem; letter-spacing: 0.13em; text-transform: uppercase; color: var(--cyan); margin: 0 0 10px; }
       .project p { color: var(--hero-soft); margin: 0 0 14px; font-size: 0.97rem; }
       .project ul { margin: 0; padding-left: 18px; color: var(--hero-soft); font-size: 0.95rem; }
       .project li { margin-bottom: 6px; }
       .terminal {
         background: #081120; border: 1px solid #1d3349;
-        border-radius: 10px; padding: 16px 18px; font-family: "IBM Plex Mono", monospace;
+        border-radius: 10px; padding: 16px 18px; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
         font-size: 0.8rem; line-height: 1.75; color: #9fd8f2; overflow-wrap: break-word;
         align-self: start;
       }
@@ -206,7 +206,7 @@
       .job-top { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 14px; margin-bottom: 2px; }
       .job h3 { margin: 0; font-size: 1.16rem; letter-spacing: -0.01em; }
       .job-date {
-        font-family: "IBM Plex Mono", monospace; font-size: 0.76rem; font-weight: 600;
+        font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.76rem; font-weight: 600;
         background: var(--cyan-dark); color: #fff; padding: 4px 11px; border-radius: 999px; white-space: nowrap;
       }
       .job-date.past { background: var(--navy); }
@@ -242,13 +242,13 @@
       .cert:last-child { border-bottom: none; }
       .cert h3 { margin: 0 0 2px; font-size: 1rem; }
       .cert p { margin: 0; color: var(--ink-faint); font-size: 0.9rem; }
-      .cert .ref { font-family: "IBM Plex Mono", monospace; font-size: 0.74rem; }
+      .cert .ref { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.74rem; }
       .edu-item { padding: 13px 0; border-bottom: 1px solid var(--line); }
       .edu-item:last-child { border-bottom: none; }
       .edu-top { display: flex; flex-wrap: wrap; gap: 6px 12px; align-items: baseline; justify-content: space-between; }
       .edu-item h3 { margin: 0; font-size: 1rem; }
       .edu-item p { margin: 2px 0 0; color: var(--ink-faint); font-style: italic; font-size: 0.92rem; }
-      .edu-date { font-family: "IBM Plex Mono", monospace; font-size: 0.76rem; font-weight: 600; background: var(--navy); color: #fff; padding: 3px 10px; border-radius: 999px; white-space: nowrap; }
+      .edu-date { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.76rem; font-weight: 600; background: var(--navy); color: #fff; padding: 3px 10px; border-radius: 999px; white-space: nowrap; }
       @media (prefers-color-scheme: dark) { .edu-date { background: #2a4767; } }
       .soft-list { list-style: none; margin: 6px 0 0; padding: 0; }
       .soft-list li { padding: 7px 0 7px 20px; position: relative; color: var(--ink-soft); font-size: 0.95rem; }
@@ -270,7 +270,7 @@
       .contact-row a { color: #fff; text-decoration: none; font-weight: 600; font-size: 1.02rem; }
       .contact-row a:hover { text-decoration: underline; }
       .copy-btn {
-        font-family: "IBM Plex Mono", monospace; font-size: 0.74rem; font-weight: 500;
+        font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.74rem; font-weight: 500;
         background: rgba(255,255,255,0.10); color: #cfe3f2; border: 1px solid rgba(255,255,255,0.22);
         padding: 7px 12px; min-height: 36px; border-radius: 8px; cursor: pointer;
       }
